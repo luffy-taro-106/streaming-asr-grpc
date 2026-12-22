@@ -1,0 +1,4 @@
+grpcio==1.71.0
+grpcio-tools==1.71.0
+pydub==0.25.1
+nemo-toolkit[asr]==2.3.1
